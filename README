@@ -1,0 +1,15 @@
+CPT 113 - Binary Search Program
+
+This project is a C++ console application that demonstrates the Binary Search algorithm, completed for the CPT 113 course at Universiti Sains Malaysia (USM).
+
+To ensure the binary search can function, the program first sorts the user-provided array using a Quicksort algorithm.
+
+Features
+
+Binary Search: Efficiently finds a user-specified value in a sorted list.
+
+Quicksort: Sorts the user's input array in ascending order before searching.
+
+Input Validation: Ensures user input for array size and elements is valid.
+
+Looping: Allows the user to perform multiple searches in one session.
